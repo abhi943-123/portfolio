@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abhishek Mandal | Alteryx & Power BI Specialist</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#0b0f18;
+  --accent:#5da9ff;
+  --text:#ffffff;
+  --muted:#a0a8b5;
+}
+
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ font-family:Inter,sans-serif;
+}
+
+body{
+ background:var(--bg);
+ color:var(--text);
+ line-height:1.6;
+ overflow-x:hidden;
+}
+
+/* subtle node background */
+#bg{
+ position:fixed;
+ top:0;
+ left:0;
+ width:100%;
+ height:100%;
+ z-index:-1;
+ opacity:.35;
+}
+
+.container{
+ width:90%;
+ max-width:1100px;
+ margin:auto;
+}
+
+/* NAV */
+nav{
+ padding:30px 0;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+}
+
+nav h1{
+ font-size:18px;
+ font-weight:600;
+}
+
+nav a{
+ margin-left:30px;
+ text-decoration:none;
+ color:var(--muted);
+ font-size:14px;
+}
+
+/* HERO */
+.hero{
+ padding:120px 0 140px;
+}
+
+.hero h2{
+ font-size:64px;
+ font-weight:800;
+ line-height:1.1;
+ margin-bottom:20px;
+}
+
+.hero p{
+ font-size:22px;
+ color:var(--muted);
+ margin-bottom:40px;
+}
+
+.tagline{
+ color:var(--accent);
+ margin-bottom:16px;
+ font-weight:600;
+ letter-spacing:1px;
+}
+
+.btn{
+ display:inline-block;
+ padding:14px 26px;
+ border-radius:8px;
+ text-decoration:none;
+ font-weight:600;
+ margin-right:16px;
+ transition:.25s;
+}
+
+.primary{
+ background:var(--accent);
+ color:#000;
+}
+
+.primary:hover{opacity:.85;}
+
+.secondary{
+ border:1px solid var(--muted);
+ color:white;
+}
+
+.secondary:hover{border-color:var(--accent);}
+
+/* SECTION */
+.section{
+ padding:100px 0;
+}
+
+.section h3{
+ font-size:36px;
+ margin-bottom:60px;
+}
+
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+ gap:40px;
+}
+
+.card{
+ padding:30px;
+ border:1px solid rgba(255,255,255,0.08);
+ border-radius:12px;
+}
+
+.card h4{
+ color:var(--accent);
+ margin-bottom:16px;
+}
+
+.card li{
+ list-style:none;
+ margin-bottom:10px;
+ color:var(--muted);
+}
+
+.metric{
+ font-size:44px;
+ font-weight:800;
+ color:var(--accent);
+}
+
+footer{
+ padding:80px 0;
+ color:var(--muted);
+ text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="bg"></canvas>
+
+<div class="container">
+
+<nav>
+ <h1>Abhishek Mandal</h1>
+ <div>
+   <a href="projects.html">Projects</a>
+   <a href="#contact">Contact</a>
+ </div>
+</nav>
+
+<section class="hero">
+ <div class="tagline">Alteryx & Power BI Specialist</div>
+ <h2>Automation. Analytics. Impact.</h2>
+ <p>Powering Decisions Through Data</p>
+
+ <a href="projects.html" class="btn primary">View Projects</a>
+ <a href="resume.pdf" class="btn secondary" download>Download Resume</a>
+</section>
+
+<section class="section">
+ <h3>What I Can Do</h3>
+
+ <div class="grid">
+   <div class="card">
+     <h4>Alteryx Automation</h4>
+     <ul>
+       <li>End-to-end workflow automation</li>
+       <li>Financial reconciliation engines</li>
+       <li>Compliance systems</li>
+       <li>Reusable scalable macros</li>
+     </ul>
+   </div>
+
+   <div class="card">
+     <h4>Power BI Dashboards</h4>
+     <ul>
+       <li>Executive dashboards</li>
+       <li>KPI tracking systems</li>
+       <li>Data modeling</li>
+       <li>Decision support analytics</li>
+     </ul>
+   </div>
+
+   <div class="card">
+     <h4>Analytics Consulting</h4>
+     <ul>
+       <li>Performance tracking systems</li>
+       <li>Reporting architecture</li>
+       <li>KPI frameworks</li>
+       <li>Structured analytics</li>
+     </ul>
+   </div>
+ </div>
+</section>
+
+<section class="section">
+ <h3>Impact Delivered</h3>
+
+ <div class="grid">
+   <div>
+     <div class="metric">70–80%</div>
+     <p>Manual Work Reduced</p>
+   </div>
+
+   <div>
+     <div class="metric">Daily</div>
+     <p>Automated Reporting</p>
+   </div>
+
+   <div>
+     <div class="metric">Multi-Region</div>
+     <p>Compliance Solutions</p>
+   </div>
+ </div>
+</section>
+
+<section class="section" id="contact">
+ <h3>Contact</h3>
+ <p style="color:var(--muted);max-width:600px;">
+   Available for select freelance and full-time opportunities.
+ </p>
+
+ <br>
+
+ <p>Email: 
+   <a href="mailto:abhishekmandal943@gmail.com" style="color:#5da9ff;text-decoration:none;">
+     abhishekmandal943@gmail.com
+   </a>
+ </p>
+
+ <p>LinkedIn: 
+   <a href="https://www.linkedin.com/in/abhishek-mandal-b24232b2" target="_blank" style="color:#5da9ff;text-decoration:none;">
+     linkedin.com/in/abhishek-mandal-b24232b2
+   </a>
+ </p>
+
+ <p>Location: Hyderabad, India</p>
+</section>
+
+<footer>
+ © 2026 Abhishek Mandal
+</footer>
+
+</div>
+
+<script>
+const canvas=document.getElementById("bg");
+const ctx=canvas.getContext("2d");
+canvas.width=window.innerWidth;
+canvas.height=window.innerHeight;
+
+let nodes=[];
+for(let i=0;i<70;i++){
+ nodes.push({
+  x:Math.random()*canvas.width,
+  y:Math.random()*canvas.height,
+  vx:(Math.random()-0.5)*0.3,
+  vy:(Math.random()-0.5)*0.3
+ });
+}
+
+function draw(){
+ ctx.clearRect(0,0,canvas.width,canvas.height);
+
+ nodes.forEach(n=>{
+  n.x+=n.vx;
+  n.y+=n.vy;
+
+  if(n.x<0||n.x>canvas.width)n.vx*=-1;
+  if(n.y<0||n.y>canvas.height)n.vy*=-1;
+
+  ctx.beginPath();
+  ctx.arc(n.x,n.y,1.5,0,Math.PI*2);
+  ctx.fillStyle="#5da9ff";
+  ctx.fill();
+ });
+
+ for(let i=0;i<nodes.length;i++){
+  for(let j=i+1;j<nodes.length;j++){
+   let dx=nodes[i].x-nodes[j].x;
+   let dy=nodes[i].y-nodes[j].y;
+   let dist=Math.sqrt(dx*dx+dy*dy);
+   if(dist<120){
+    ctx.beginPath();
+    ctx.moveTo(nodes[i].x,nodes[i].y);
+    ctx.lineTo(nodes[j].x,nodes[j].y);
+    ctx.strokeStyle="rgba(93,169,255,0.08)";
+    ctx.stroke();
+   }
+  }
+ }
+
+ requestAnimationFrame(draw);
+}
+draw();
+</script>
+
+</body>
+</html>

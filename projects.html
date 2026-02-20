@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | Abhishek Mandal</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#0b0f18;
+  --accent:#5da9ff;
+  --text:#ffffff;
+  --muted:#a0a8b5;
+}
+
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ font-family:Inter,sans-serif;
+}
+
+body{
+ background:var(--bg);
+ color:var(--text);
+ line-height:1.6;
+ overflow-x:hidden;
+}
+
+/* subtle background */
+.bg{
+ position:fixed;
+ width:100%;
+ height:100%;
+ z-index:-1;
+ opacity:.12;
+ background-image:
+ radial-gradient(circle at 25% 30%,#5da9ff 1px,transparent 1px),
+ radial-gradient(circle at 75% 70%,#5da9ff 1px,transparent 1px);
+ background-size:140px 140px;
+}
+
+.container{
+ width:90%;
+ max-width:1150px;
+ margin:auto;
+}
+
+/* NAV */
+nav{
+ padding:30px 0;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+}
+
+nav h1{
+ font-size:18px;
+ font-weight:600;
+}
+
+nav a{
+ margin-left:30px;
+ text-decoration:none;
+ color:var(--muted);
+ font-size:14px;
+}
+
+/* HERO */
+.hero{
+ padding:120px 0 70px;
+}
+
+.hero h2{
+ font-size:54px;
+ font-weight:800;
+ margin-bottom:10px;
+}
+
+.hero p{
+ color:var(--muted);
+ font-size:18px;
+}
+
+/* GRID */
+.projects{
+ padding:40px 0 120px;
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+ gap:40px;
+}
+
+/* CARD */
+.card{
+ padding:34px;
+ border-radius:16px;
+ border:1px solid rgba(255,255,255,0.08);
+ background:rgba(255,255,255,0.02);
+ backdrop-filter:blur(8px);
+ transition:.35s ease;
+}
+
+/* hover */
+.card:hover{
+ transform:translateY(-10px);
+ border:1px solid var(--accent);
+ box-shadow:0 0 40px rgba(93,169,255,0.15);
+}
+
+.card h3{
+ color:var(--accent);
+ margin-bottom:10px;
+ font-size:20px;
+}
+
+.freq{
+ font-size:13px;
+ color:var(--muted);
+ margin-bottom:14px;
+}
+
+.card p{
+ color:var(--muted);
+ font-size:14px;
+}
+
+/* reveal animation */
+.reveal{
+ opacity:0;
+ transform:translateY(40px);
+ transition:.8s ease;
+}
+
+.reveal.active{
+ opacity:1;
+ transform:translateY(0);
+}
+
+footer{
+ text-align:center;
+ padding:70px 0;
+ color:var(--muted);
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div class="container">
+
+<nav>
+ <h1>Abhishek Mandal</h1>
+ <div>
+   <a href="index.html">Home</a>
+   <a href="index.html#contact">Contact</a>
+ </div>
+</nav>
+
+<section class="hero">
+ <h2>Selected Work</h2>
+ <p>Automation systems, analytics engines, and dashboards built for real business impact.</p>
+</section>
+
+<section class="projects">
+
+<div class="card reveal">
+<h3>GST (GSTR-1) Automation</h3>
+<div class="freq">Monthly • Alteryx</div>
+<p>
+End-to-end GST automation generating return-ready datasets with intelligent tagging and compliance checks for India and Singapore entities. Reduced manual effort and improved filing accuracy.
+</p>
+</div>
+
+<div class="card reveal">
+<h3>Reconciliation & Summarization Engine</h3>
+<div class="freq">Monthly • Alteryx</div>
+<p>
+Built scalable reconciliation workflows across GSTR-1, GSTR-2B and Trial Balance datasets with automated HSN summaries, document-series reports and entity-level financial views.
+</p>
+</div>
+
+<div class="card reveal">
+<h3>TDS Liability & Compliance Engine</h3>
+<div class="freq">Monthly • Alteryx</div>
+<p>
+Automated liability computation across ERP sources with PAN validation, 206AB applicability, LDC checks and compliance tagging ensuring accurate deduction reporting.
+</p>
+</div>
+
+<div class="card reveal">
+<h3>Capital Gain/Loss Computation</h3>
+<div class="freq">Daily • Alteryx</div>
+<p>
+FIFO-based capital gains engine calculating realized and unrealized gains with bhav copy integration and entity-level reconciliation for accurate investment reporting.
+</p>
+</div>
+
+<div class="card reveal">
+<h3>Clause 34(a)/44(a) Automation</h3>
+<div class="freq">Half-Yearly • Alteryx</div>
+<p>
+Audit-support automation mapping expense transactions to TDS deductions with GRIR cross-referencing and mismatch tagging for compliance validation.
+</p>
+</div>
+
+<div class="card reveal">
+<h3>Benchmarking Analytics Dashboard</h3>
+<div class="freq">Power BI • Azure</div>
+<p>
+Interactive benchmarking dashboard enabling users to filter by industry, NIC and financial criteria while identifying failure points in hierarchical evaluation.
+</p>
+</div>
+
+<div class="card reveal">
+<h3>Employee Survey Analytics</h3>
+<div class="freq">Alteryx</div>
+<p>
+Automated employee sentiment and manager-level happiness index from survey responses, generating structured leadership insights.
+</p>
+</div>
+
+</section>
+
+<footer>
+ © 2026 Abhishek Mandal — Automation & Analytics
+</footer>
+
+</div>
+
+<script>
+const reveals=document.querySelectorAll('.reveal');
+window.addEventListener('scroll',()=>{
+ reveals.forEach(el=>{
+  const top=el.getBoundingClientRect().top;
+  if(top<window.innerHeight-80){
+   el.classList.add('active');
+  }
+ });
+});
+</script>
+
+</body>
+</html>
